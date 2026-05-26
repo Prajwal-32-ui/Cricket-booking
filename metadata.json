@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Booking",
+  "description": "An interactive cricket ground booking and players' real-time availability management app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
